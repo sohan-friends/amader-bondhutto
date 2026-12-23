@@ -1,2 +1,2 @@
 # amader-bondhutto
-আমাদের বন্ধুদের জন্য একটি বাংলা সোশ্যাল মিডিয়া অ্যাপ।আমাদের বন্ধুদের জন্য একটি বাংলা সোশ্যাল মিডিয়া অ্যাপ।
+https://github.com/sohan-friends/amader-bondhutto/settings/pages
